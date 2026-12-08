@@ -38,6 +38,12 @@ Entendimiento-Visualizacion-y-Tratamiento-de-Datos/
 
 Jaime Roberto Muñoz Luque.
 
+## Herramientas
+
+- **R** — limpieza, análisis exploratorio y visualización de datos.
+- **Shiny** — aplicaciones interactivas básicas.
+- **R Markdown** — informes reproducibles renderizados en HTML.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Talleres/`, `Recursos/`, `Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
