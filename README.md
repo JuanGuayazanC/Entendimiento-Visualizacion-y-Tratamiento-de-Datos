@@ -1,31 +1,40 @@
 # Entendimiento, Visualización y Tratamiento de Datos (EVTD)
 
-Agrupa los talleres, recursos y el proyecto del curso.
+Agrupa las actividades académicas y los proyectos del curso.
 
-## Autor
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, consulta [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-Escuela Colombiana de Ingeniería Julio Garavito
+## Sobre la materia
 
-## Información académica
-
+**Entendimiento, Visualización y Tratamiento de Datos (EVTD)**  
 **Unidad académica:** Coordinación de Ingeniería Estadística (IEST)  
 **Programa:** Ingeniería Estadística  
-**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito
+
+**Profesor:** JAIME ROBERTO MUÑOZ LUQUE  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+
+## Proyectos destacados
+
+- [Análisis Exploratorio y Visualización del Desempeño ICFES](https://github.com/JuanGuayazanC/Analisis-Exploratorio-y-Visualizacion-del-Desempeno-ICFES-EVTD): Explora y visualiza el desempeño académico a partir de datos del ICFES.
 
 ## Estructura del proyecto
 
-```
-Entendimiento-Visualizacion-y-Tratamiento-de-Datos/
-├── Talleres/
-│   └── Medidas-y-Estadisticos-EVTD/
-├── Recursos/
-│   └── Visualizacion-Exploratoria-Exoplanetas-EVTD/
-└── Proyectos/
-    └── Analisis-Exploratorio-y-Visualizacion-del-Desempeno-ICFES-EVTD/
+```text
+📦 Entendimiento-Visualizacion-y-Tratamiento-de-Datos
+ ┣ 📂 Talleres/
+ ┃ ┗ 🔗 Medidas-y-Estadisticos-EVTD    # Taller: Medidas de Tendencia Central y Calidad de Datos
+ ┣ 📂 Recursos/
+ ┃ ┗ 🔗 Visualizacion-Exploratoria-Exoplanetas-EVTD    # Recurso: Visualización Exploratoria — Catálogo de Exoplanetas
+ ┣ 📂 Proyectos/
+ ┃ ┗ 🔗 Analisis-Exploratorio-y-Visualizacion-del-Desempeno-ICFES-EVTD    # Proyecto: Análisis Exploratorio y Visualización del Desempeño ICFES
+ ┣ ⚙️ .gitmodules    # Rutas y URL de los submódulos
+ ┗ 📄 README.md      # Este archivo
 ```
 
 ## Temas del curso
+
+El curso aborda los siguientes temas.
 
 - Medidas de tendencia central y cuantiles sobre variables ordinales.
 - Calidad de datos, datos faltantes y reportes automáticos de exploración.
@@ -40,29 +49,27 @@ Entendimiento-Visualizacion-y-Tratamiento-de-Datos/
 - El taller (`Medidas-y-Estadisticos-EVTD`) se entregó junto con Daniel Esteban Rodríguez Suárez.
 - El proyecto del curso tiene una estructura de README distinta a la del resto de actividades académicas, ya que corresponde a un trabajo de análisis extendido y no a una entrega puntual.
 
-## Profesor
-
-Jaime Roberto Muñoz Luque.
-
 ## Herramientas
 
-- **R** — limpieza, análisis exploratorio y visualización de datos.
-- **Shiny** — aplicaciones interactivas básicas.
-- **R Markdown** — informes reproducibles renderizados en HTML.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+</p>
+
+- **R:** limpieza, exploración y visualización de datos.
+- **Shiny:** aplicaciones interactivas.
+- **R Markdown:** informes reproducibles.
+- **Git:** gestión de los repositorios y submódulos.
 
 ## Cómo usar este repositorio
 
-Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Talleres/`, `Recursos/`, `Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+Este repositorio no contiene código directamente. Cada submódulo de git apunta al repositorio de una actividad o proyecto, con su propio README.
 
-- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
-- **Para tener todo el contenido en tu máquina**:
+> [!TIP]
+> En GitHub, abre la carpeta de una actividad para consultar su repositorio y README.
 
-```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Entendimiento-Visualizacion-y-Tratamiento-de-Datos.git
-```
+## Acceso y aportes
 
-Si ya clonaste el repositorio sin submódulos:
+Si quieres consultar las actividades privadas o contribuir, [abre un issue](https://github.com/JuanGuayazanC/Entendimiento-Visualizacion-y-Tratamiento-de-Datos/issues/new) en este repositorio.
 
-```bash
-git submodule update --init --recursive
-```
+Explora, estudia y colabora. 🌱
